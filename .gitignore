@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# venvs
+.venv*/
+venv/
+env/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# logs
+*.log
+
+# RESULTS + GENERATED ARTIFACTS (keep out of Git)
+results/
+aligned_ecg_windows*/
+HRV_Metrics*/
+diabetes_subset_ecg_data/
+diabetes_subset_pictures-glucose-food-insulin/
+*.json
+
+
+# Generated datasets (keep out unless you decide otherwise)
+combined_hrv_glucose*.csv
+model_ready_dataset.csv
+classification_results*.csv
+classification_feature_importance*.csv
+classification_summary_improved.txt
+enhanced_feature_importance.csv
+pilot_*_summary.cs
